@@ -14,8 +14,8 @@ class DatabaseSeeder extends Seeder
         // role tidak masuk $fillable (aman dari mass-assignment), jadi pakai unguarded
         User::unguarded(function () {
             User::updateOrCreate(
-                ['email' => 'admin@agrisense.test'],
-                ['name' => 'Admin AgriSense', 'password' => Hash::make('password'), 'role' => 'admin', 'email_verified_at' => now()]
+                ['email' => 'admin@agrisense.id'],
+                ['name' => 'Admin Dinas Pertanian', 'password' => Hash::make('password'), 'role' => 'admin', 'email_verified_at' => now()]
             );
             User::updateOrCreate(
                 ['email' => 'petani@agrisense.test'],
