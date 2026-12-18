@@ -1,0 +1,212 @@
+@import 'tailwindcss';
+
+@import 'tw-animate-css';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    --font-sans:
+        'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+
+    --radius-lg: var(--radius);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-sm: calc(var(--radius) - 4px);
+
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+
+    --color-chart-1: var(--chart-1);
+    --color-chart-2: var(--chart-2);
+    --color-chart-3: var(--chart-3);
+    --color-chart-4: var(--chart-4);
+    --color-chart-5: var(--chart-5);
+
+    --color-sidebar: var(--sidebar);
+    --color-sidebar-foreground: var(--sidebar-foreground);
+    --color-sidebar-primary: var(--sidebar-primary);
+    --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+    --color-sidebar-accent: var(--sidebar-accent);
+    --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+    --color-sidebar-border: var(--sidebar-border);
+    --color-sidebar-ring: var(--sidebar-ring);
+}
+
+.auth-photo-background {
+    background-color: #072619;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgb(5 32 21 / 68%) 0%,
+            rgb(11 59 38 / 42%) 55%,
+            rgb(4 24 16 / 58%) 100%
+        ),
+        url('../images/agrisense-field-background.webp');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.app-photo-background {
+    background-color: #e9f0ec;
+    background-image:
+        radial-gradient(circle at top right, rgb(13 148 136 / 8%), transparent 45%),
+        radial-gradient(circle at bottom left, rgb(22 163 74 / 7%), transparent 50%);
+}
+
+.app-photo-header {
+    background-color: #0f3d28;
+    background-image:
+        linear-gradient(
+            105deg,
+            rgb(7 38 24 / 92%) 0%,
+            rgb(20 83 45 / 86%) 58%,
+            rgb(15 118 110 / 78%) 100%
+        ),
+        url('../images/agrisense-field-background.webp');
+    background-position: center 45%;
+    background-size: cover;
+}
+
+:root {
+    --background: #e9f0ec;
+    --foreground: #122119;
+    --card: #fcfdfb;
+    --card-foreground: #122119;
+    --popover: #fcfdfb;
+    --popover-foreground: #122119;
+    --primary: #166534;
+    --primary-foreground: #f4fbf6;
+    --secondary: #e3ece7;
+    --secondary-foreground: #143624;
+    --muted: #eef4f0;
+    --muted-foreground: #556b5f;
+    --accent: #d8efe6;
+    --accent-foreground: #0f4c3a;
+    --destructive: #c83e37;
+    --destructive-foreground: #fff8f7;
+    --border: #cfe0d6;
+    --input: #d6e4dc;
+    --ring: #0f766e;
+    --chart-1: #166534;
+    --chart-2: #0f766e;
+    --chart-3: #b45309;
+    --chart-4: #4d7c0f;
+    --chart-5: #0284c7;
+    --radius: 0.75rem;
+    --sidebar: #f3f7f4;
+    --sidebar-foreground: #122119;
+    --sidebar-primary: #166534;
+    --sidebar-primary-foreground: #f4fbf6;
+    --sidebar-accent: #d8efe6;
+    --sidebar-accent-foreground: #0f4c3a;
+    --sidebar-border: #cfe0d6;
+    --sidebar-ring: #0f766e;
+}
+
+.dark {
+    --background: #09130f;
+    --foreground: #e5f0ea;
+    --card: #101d18;
+    --card-foreground: #e5f0ea;
+    --popover: #101d18;
+    --popover-foreground: #e5f0ea;
+    --primary: #34d399;
+    --primary-foreground: #052619;
+    --secondary: #162821;
+    --secondary-foreground: #d3e7dc;
+    --muted: #14231d;
+    --muted-foreground: #8aa396;
+    --accent: #13332b;
+    --accent-foreground: #6ee7b7;
+    --destructive: #f87171;
+    --destructive-foreground: #290909;
+    --border: #20382e;
+    --input: #223b31;
+    --ring: #2dd4bf;
+    --chart-1: #34d399;
+    --chart-2: #2dd4bf;
+    --chart-3: #fbbf24;
+    --chart-4: #a3e635;
+    --chart-5: #38bdf8;
+    --sidebar: #0c1713;
+    --sidebar-foreground: #e5f0ea;
+    --sidebar-primary: #34d399;
+    --sidebar-primary-foreground: #052619;
+    --sidebar-accent: #13332b;
+    --sidebar-accent-foreground: #6ee7b7;
+    --sidebar-border: #20382e;
+    --sidebar-ring: #2dd4bf;
+}
+
+.dark .auth-photo-background {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgb(3 15 10 / 78%) 0%,
+            rgb(8 36 26 / 56%) 55%,
+            rgb(3 15 10 / 70%) 100%
+        ),
+        url('../images/agrisense-field-background.webp');
+}
+
+.dark .app-photo-background {
+    background-color: #09130f;
+    background-image:
+        radial-gradient(circle at top right, rgb(45 212 191 / 9%), transparent 45%),
+        radial-gradient(circle at bottom left, rgb(52 211 153 / 7%), transparent 50%);
+}
+
+.dark .app-photo-header {
+    background-image:
+        linear-gradient(
+            105deg,
+            rgb(4 18 12 / 92%) 0%,
+            rgb(11 46 31 / 86%) 60%,
+            rgb(13 66 61 / 80%) 100%
+        ),
+        url('../images/agrisense-field-background.webp');
+}
+
+@layer base {
+    * {
+        @apply border-border outline-ring/50;
+    }
+
+    body {
+        @apply bg-background text-foreground antialiased;
+    }
+
+    table tbody tr {
+        @apply transition-colors hover:bg-muted/70;
+    }
+}
